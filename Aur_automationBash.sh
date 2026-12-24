@@ -205,7 +205,7 @@ while true; do
 	    clear
 	    echo "Опции:"
 	    echo "[1] Установка базовых зависимостей для установки (base-devel, git)"
-	    echo "[2] Вывод установлен ли какой-либо AUR"
+	    echo "[2] Проверка на наличие AUR"
 	    echo "[3] Удаление AUR"
 	    echo "[4] Очистка от кэша AUR"
 	    echo "[0] Выход"
@@ -222,10 +222,11 @@ while true; do
 	    if [[ "$options" == "2" ]]; then
 		    echo "Внимание! Если в выводе появилась путь до папки"
 		    sleep 1
+
 		    echo "Например: /usr/bin/yay"
 		    sleep 1
 		    echo "То значит этот AUR есть на вашем устройстве"
-		    sleep 2
+		    sleep 3
 		    echo "Проверка YAY..."
 		    sleep 1
 		    if ! command -v yay; then
