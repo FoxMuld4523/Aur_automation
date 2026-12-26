@@ -9,3 +9,4 @@ Auto_settings
 Auto_settings
 Aur_automation
 *.spec
+.idea/
